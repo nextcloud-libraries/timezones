@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/nextcloud-libraries/timezones/compare/v2.0.0...v2.0.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** Fix npm audit ([5152341](https://github.com/nextcloud-libraries/timezones/commit/5152341cb6f43097eb82b9129fc3185a6144e0b4))
+
 # [2.0.0](https://github.com/nextcloud-libraries/timezones/compare/v1.1.0...v2.0.0) (2026-11-15)
 
 
